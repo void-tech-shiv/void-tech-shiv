@@ -261,6 +261,87 @@
 
 </div>
 
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does | Stack / status |
+|---|---|---|
+| **[AI-SOC](https://github.com/void-tech-shiv/AI-SOC)** | Educational security operations platform with log ingestion, deterministic detections, alert management and incident correlation. | Python · FastAPI · Next.js · Neon PostgreSQL · In development |
+| **[DocVerify AI — SIH 26188](https://github.com/void-tech-shiv/AI-Based-Fake-Identity-Document-Screening-System-SIH26188)** | Identity and document screening with OCR, MRZ validation, tampering detection and risk assessment. | Python · React · FastAPI · Prototype |
+| **[PassCheck](https://github.com/void-tech-shiv/Passcheck)** | Browser-based password strength and breach exposure analysis. | TypeScript · Next.js · [Live app](https://get-passcheck.vercel.app/) |
+| **[VisionPort](https://github.com/void-tech-shiv/VisionPort1111)** | Traffic object detection using a pretrained YOLOv8n model and a FastAPI gateway. | Python · YOLO · Demo |
+| **[VoidTech Solution](https://github.com/void-tech-shiv/Voidtechsolution)** | Full-stack software agency platform. | Next.js · TypeScript · Prisma · PostgreSQL |
+
+---
+
+## 👀 Profile Views
+
+<div align="center">
+  
+<img src="https://count.getloli.com/@void-tech-shiv?theme=booru-twifanartsfw&padding=7&scale=1&align=top&pixelated=1&darkmode=auto" />
+  
+</div>
+
+---
+
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=void-tech-shiv&theme=tokyonight" />
+
+</div>
+
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+
+<img src="https://streak-stats.demolab.com?user=void-tech-shiv&theme=tokyonight&hide_border=true" alt="GitHub Streak">
+
+</div>
+
+---
+
+
+## 🌱 Currently Learning
+
+```
+📌 Advanced AI & Deep Learning
+📌 Full-Stack Development
+📌 AI Platform Engineering
+📌 Cybersecurity & Secure Systems
+📌 Scalable Systems & Automation
+```
+
+---
+
+## 🐍 Snake Animation
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/github-contribution-grid-snake.svg">
+  <img alt="Shivanshu's snake contribution animation" src="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/github-contribution-grid-snake.svg">
+</picture>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+</div>
+
+<h3 align="center">
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png">
+
+</h3>
+
+---
+
 ### ✍️ Dev Quote of the Day
 
 <div align="center">
