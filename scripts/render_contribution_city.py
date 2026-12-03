@@ -32,4 +32,5 @@ for mode in ("dark","light"):
     svg = chart(mode=="light")
     ET.fromstring(svg)
     Path(f"dist/contribution-city-{mode}.svg").write_text(svg,encoding="utf-8")
+    Path(f"dist/contribution-city-emerald-v3-{mode}.svg").write_text(svg,encoding="utf-8")
 print(f"Generated two 3D charts from {len(days)} calendar cells.")

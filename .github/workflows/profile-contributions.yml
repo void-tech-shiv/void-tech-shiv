@@ -8,6 +8,7 @@ on:
     paths:
       - README.md
       - scripts/render_contribution_city.py
+      - scripts/render_profile_telemetry.py
       - .github/workflows/profile-contributions.yml
 concurrency:
   group: profile-contribution-animations
@@ -37,6 +38,10 @@ jobs:
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
       - name: Generate 3D contribution city
         run: python3 scripts/render_contribution_city.py
+      - name: Generate themed telemetry
+        run: python3 scripts/render_profile_telemetry.py
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Publish contribution SVGs
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:

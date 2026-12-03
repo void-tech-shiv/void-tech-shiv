@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/void-dimension/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/void-dimension/hero-light.svg">
-  <img alt="VOID TECH SHIV — AI, ML, full-stack and cybersecurity student developer" src="assets/void-dimension/hero-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/void-emerald-v3/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/void-emerald-v3/hero-light.svg">
+  <img alt="VOID TECH SHIV — AI, ML, full-stack and cybersecurity student developer" src="assets/void-emerald-v3/hero-dark.svg" width="100%">
 </picture>
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-202d27?style=for-the-badge&logo=googlechrome&logoColor=a7f3d0)](https://www.codedev.co.in/) [![Repositories](https://img.shields.io/badge/REPOSITORIES-202d27?style=for-the-badge&logo=github&logoColor=34d399)](https://github.com/void-tech-shiv?tab=repositories) [![LinkedIn](https://img.shields.io/badge/CONNECT-202d27?style=for-the-badge&logo=linkedin&logoColor=a7f3d0)](https://www.linkedin.com/in/shivanshusatyajeet/)
@@ -32,25 +32,25 @@ Building AI-powered applications, full-stack products, developer tools and autom
 ## 02 / Neural core · AI Command Center
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/void-dimension/core-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/void-dimension/core-light.svg">
-  <img alt="AI command center: generative AI, vision, full-stack, local AI, security, cloud and automation" src="assets/void-dimension/core-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/void-emerald-v3/core-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/void-emerald-v3/core-light.svg">
+  <img alt="AI command center: generative AI, vision, full-stack, local AI, security, cloud and automation" src="assets/void-emerald-v3/core-dark.svg" width="100%">
 </picture>
 
 ## 03 / 3D technology modules
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/void-dimension/matrix-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/void-dimension/matrix-light.svg">
-  <img alt="Technology matrix: languages, web, AI, data, DevOps, mobile, design and testing" src="assets/void-dimension/matrix-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/void-emerald-v3/matrix-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/void-emerald-v3/matrix-light.svg">
+  <img alt="Technology matrix: languages, web, AI, data, DevOps, mobile, design and testing" src="assets/void-emerald-v3/matrix-dark.svg" width="100%">
 </picture>
+
+<details>
+<summary>Explore the wider toolkit and original technology logos</summary>
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=py,java,c,js,ts,react,nextjs,nodejs,fastapi,pytorch,opencv,postgres,mongodb,redis,docker,git,githubactions,cloudflare,vercel,flutter&perline=10" alt="Selected technology icons" width="85%">
 </div>
-
-<details>
-<summary>Explore the wider toolkit</summary>
 
 | Area | Tools and concepts |
 |---|---|
@@ -71,7 +71,7 @@ Building AI-powered applications, full-stack products, developer tools and autom
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/void-tech-shiv/AI-SOC"><img src="assets/void-dimension/project-1.svg" width="100%" alt="AI-SOC — project illustration"></a>
+<a href="https://github.com/void-tech-shiv/AI-SOC"><img src="assets/void-emerald-v3/project-1.svg" width="100%" alt="AI-SOC — project illustration"></a>
 
 ### [AI-SOC](https://github.com/void-tech-shiv/AI-SOC)
 Security operations platform with log ingestion, detections and incident correlation.
@@ -83,7 +83,7 @@ Security operations platform with log ingestion, detections and incident correla
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/void-tech-shiv/AI-Based-Fake-Identity-Document-Screening-System-SIH26188"><img src="assets/void-dimension/project-2.svg" width="100%" alt="DocVerify AI — project illustration"></a>
+<a href="https://github.com/void-tech-shiv/AI-Based-Fake-Identity-Document-Screening-System-SIH26188"><img src="assets/void-emerald-v3/project-2.svg" width="100%" alt="DocVerify AI — project illustration"></a>
 
 ### [DocVerify AI](https://github.com/void-tech-shiv/AI-Based-Fake-Identity-Document-Screening-System-SIH26188)
 Identity document screening with OCR, validation and risk assessment.
@@ -97,7 +97,7 @@ Identity document screening with OCR, validation and risk assessment.
 <tr>
 <td valign="top">
 
-<a href="https://github.com/void-tech-shiv/Passcheck"><img src="assets/void-dimension/project-3.svg" width="100%" alt="PassCheck — project illustration"></a>
+<a href="https://github.com/void-tech-shiv/Passcheck"><img src="assets/void-emerald-v3/project-3.svg" width="100%" alt="PassCheck — project illustration"></a>
 
 ### [PassCheck](https://github.com/void-tech-shiv/Passcheck)
 Privacy-focused password strength and breach exposure analysis.
@@ -109,7 +109,7 @@ Privacy-focused password strength and breach exposure analysis.
 </td>
 <td valign="top">
 
-<a href="https://github.com/void-tech-shiv/VisionPort1111"><img src="assets/void-dimension/project-4.svg" width="100%" alt="VisionPort — project illustration"></a>
+<a href="https://github.com/void-tech-shiv/VisionPort1111"><img src="assets/void-emerald-v3/project-4.svg" width="100%" alt="VisionPort — project illustration"></a>
 
 ### [VisionPort](https://github.com/void-tech-shiv/VisionPort1111)
 Traffic object detection using YOLOv8n and a FastAPI gateway.
@@ -123,7 +123,7 @@ Traffic object detection using YOLOv8n and a FastAPI gateway.
 <tr>
 <td valign="top">
 
-<a href="https://github.com/void-tech-shiv/Voidtechsolution"><img src="assets/void-dimension/project-5.svg" width="100%" alt="VoidTech Solution — project illustration"></a>
+<a href="https://github.com/void-tech-shiv/Voidtechsolution"><img src="assets/void-emerald-v3/project-5.svg" width="100%" alt="VoidTech Solution — project illustration"></a>
 
 ### [VoidTech Solution](https://github.com/void-tech-shiv/Voidtechsolution)
 Full-stack software agency platform.
@@ -135,7 +135,7 @@ Full-stack software agency platform.
 </td>
 <td valign="top">
 
-<a href="https://github.com/void-tech-shiv/kluchat"><img src="assets/void-dimension/project-6.svg" width="100%" alt="KLU Chat — project illustration"></a>
+<a href="https://github.com/void-tech-shiv/kluchat"><img src="assets/void-emerald-v3/project-6.svg" width="100%" alt="KLU Chat — project illustration"></a>
 
 ### [KLU Chat](https://github.com/void-tech-shiv/kluchat)
 Real-time network-based chat with temporary message storage.
@@ -155,6 +155,16 @@ Real-time network-based chat with temporary message storage.
 </div>
 
 ## 05 / GitHub telemetry
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/telemetry-emerald-v3-light.svg">
+  <img src="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/telemetry-emerald-v3-dark.svg" width="100%" alt="Daily GitHub public repository metrics and contribution calendar activity">
+</picture>
+
+<sub>Daily snapshot from GitHub public repository data and the generated contribution calendar. Repository-language counts use each repository's primary language; active days are not total commits.</sub>
+
+<details>
+<summary>Detailed GitHub statistics and streak</summary>
 
 <div align="center">
 <picture>
@@ -178,12 +188,15 @@ Real-time network-based chat with temporary message storage.
 
 <sub>Statistics are provided by live GitHub-based services; counts may be cached and reflect their available data.</sub>
 
+
+</details>
+
 ## 06 / Contribution city
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/contribution-city-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/contribution-city-light.svg">
-  <img alt="Isometric 3D GitHub contribution intensity chart" src="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/contribution-city-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/contribution-city-emerald-v3-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/contribution-city-emerald-v3-light.svg">
+  <img alt="Isometric 3D GitHub contribution intensity chart" src="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/contribution-city-emerald-v3-dark.svg" width="100%">
 </picture>
 
 ## 07 / Pac-Man contribution animation
