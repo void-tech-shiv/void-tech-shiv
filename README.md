@@ -12,7 +12,6 @@
 
 </div>
 
-## 01 / Developer profile
 
 <table>
 <tr>
@@ -29,7 +28,6 @@ Building AI-powered applications, full-stack products, developer tools and autom
 </tr>
 </table>
 
-## 02 / Neural core · AI Command Center
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/void-rgb-v4/core-dark.svg">
@@ -37,7 +35,6 @@ Building AI-powered applications, full-stack products, developer tools and autom
   <img alt="AI command center: generative AI, vision, full-stack, local AI, security, cloud and automation" src="assets/void-rgb-v4/core-dark.svg" width="100%">
 </picture>
 
-## 03 / 3D technology modules
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/void-rgb-v4/tech-logos-3d-dark.svg">
@@ -63,7 +60,6 @@ Building AI-powered applications, full-stack products, developer tools and autom
 
 </details>
 
-## 04 / Project universe
 
 <table>
 <tr>
@@ -189,7 +185,7 @@ Real-time network-based chat with temporary message storage.
 
 </details>
 
-## 06 / Contribution city
+## Contribution city
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/contribution-city-rgb-v4-dark.svg">
@@ -197,7 +193,7 @@ Real-time network-based chat with temporary message storage.
   <img alt="Isometric 3D GitHub contribution intensity chart" src="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/contribution-city-rgb-v4-dark.svg" width="100%">
 </picture>
 
-## 07 / Pac-Man contribution animation
+##  Pac-Man contribution animation
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/pacman-contribution-graph-dark.svg">
@@ -218,7 +214,7 @@ Real-time network-based chat with temporary message storage.
 
 [![Contribution refresh](https://github.com/void-tech-shiv/void-tech-shiv/actions/workflows/profile-contributions.yml/badge.svg)](https://github.com/void-tech-shiv/void-tech-shiv/actions/workflows/profile-contributions.yml)
 
-## 08 / Connect and credentials
+## Connect and credentials
 
 <div align="center">
 
