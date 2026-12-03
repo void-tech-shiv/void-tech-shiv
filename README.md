@@ -6,9 +6,9 @@
   <img alt="VOID TECH SHIV — AI, ML, full-stack and cybersecurity student developer" src="assets/void-dimension/hero-dark.svg" width="100%">
 </picture>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-141b35?style=for-the-badge&logo=googlechrome&logoColor=36e2f5)](https://www.codedev.co.in/) [![Repositories](https://img.shields.io/badge/REPOSITORIES-141b35?style=for-the-badge&logo=github&logoColor=a879ff)](https://github.com/void-tech-shiv?tab=repositories) [![LinkedIn](https://img.shields.io/badge/CONNECT-141b35?style=for-the-badge&logo=linkedin&logoColor=36e2f5)](https://www.linkedin.com/in/shivanshusatyajeet/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-202d27?style=for-the-badge&logo=googlechrome&logoColor=a7f3d0)](https://www.codedev.co.in/) [![Repositories](https://img.shields.io/badge/REPOSITORIES-202d27?style=for-the-badge&logo=github&logoColor=34d399)](https://github.com/void-tech-shiv?tab=repositories) [![LinkedIn](https://img.shields.io/badge/CONNECT-202d27?style=for-the-badge&logo=linkedin&logoColor=a7f3d0)](https://www.linkedin.com/in/shivanshusatyajeet/)
 
-[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fvoid-tech-shiv&query=%24.public_repos&label=public%20repos&color=7c3aed&style=flat-square)](https://github.com/void-tech-shiv?tab=repositories) [![GitHub stars](https://img.shields.io/github/stars/void-tech-shiv?style=flat-square&label=stars&color=0891b2)](https://github.com/void-tech-shiv?tab=repositories) [![Followers](https://img.shields.io/github/followers/void-tech-shiv?style=flat-square&color=7c3aed)](https://github.com/void-tech-shiv?tab=followers)
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fvoid-tech-shiv&query=%24.public_repos&label=public%20repos&color=25835f&style=flat-square)](https://github.com/void-tech-shiv?tab=repositories) [![GitHub stars](https://img.shields.io/github/stars/void-tech-shiv?style=flat-square&label=stars&color=147d72)](https://github.com/void-tech-shiv?tab=repositories) [![Followers](https://img.shields.io/github/followers/void-tech-shiv?style=flat-square&color=25835f)](https://github.com/void-tech-shiv?tab=followers)
 
 </div>
 
@@ -159,19 +159,19 @@ Real-time network-based chat with temporary message storage.
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=void-tech-shiv&amp;theme=default">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=void-tech-shiv&amp;theme=tokyonight" width="100%" alt="GitHub activity summary">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=void-tech-shiv&amp;theme=github_dark" width="100%" alt="GitHub activity summary">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=void-tech-shiv&amp;theme=default">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=void-tech-shiv&amp;theme=tokyonight" width="48%" alt="GitHub statistics">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=void-tech-shiv&amp;theme=github_dark" width="48%" alt="GitHub statistics">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=void-tech-shiv&amp;theme=default">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=void-tech-shiv&amp;theme=tokyonight" width="48%" alt="Repositories per language">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=void-tech-shiv&amp;theme=github_dark" width="48%" alt="Repositories per language">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=void-tech-shiv&amp;theme=default&amp;hide_border=true">
-  <img src="https://streak-stats.demolab.com?user=void-tech-shiv&amp;theme=tokyonight&amp;hide_border=true" width="65%" alt="GitHub contribution streak">
+  <img src="https://streak-stats.demolab.com?user=void-tech-shiv&amp;theme=github-dark&amp;hide_border=true" width="65%" alt="GitHub contribution streak">
 </picture>
 
 </div>
@@ -211,15 +211,15 @@ Real-time network-based chat with temporary message storage.
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivanshusatyajeet/)
-[![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)](https://github.com/void-tech-shiv)
-[![Portfolio](https://img.shields.io/badge/Portfolio-7928CA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.codedev.co.in/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/xt_shivanshu)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xtshivanshu)
-[![Snapchat](https://img.shields.io/badge/Snapchat-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black)](https://www.snapchat.com/add/xt.shivanshu)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:itsupport.shiv@gmail.com)
-[![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white)](https://www.freecodecamp.org/certification/shivanshu_satyajeet/responsive-web-design)
-[![HackerRank Certificate](https://img.shields.io/badge/HackerRank%20Certificate-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/certificates/588c0e78b0e8)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-202d27?style=for-the-badge&logo=linkedin&logoColor=a7f3d0)](https://www.linkedin.com/in/shivanshusatyajeet/)
+[![GitHub](https://img.shields.io/badge/GitHub-202d27?style=for-the-badge&logo=github&logoColor=a7f3d0)](https://github.com/void-tech-shiv)
+[![Portfolio](https://img.shields.io/badge/Portfolio-202d27?style=for-the-badge&logo=googlechrome&logoColor=a7f3d0)](https://www.codedev.co.in/)
+[![X](https://img.shields.io/badge/X-202d27?style=for-the-badge&logo=x&logoColor=a7f3d0)](https://x.com/xt_shivanshu)
+[![Telegram](https://img.shields.io/badge/Telegram-202d27?style=for-the-badge&logo=telegram&logoColor=a7f3d0)](https://t.me/xtshivanshu)
+[![Snapchat](https://img.shields.io/badge/Snapchat-202d27?style=for-the-badge&logo=snapchat&logoColor=a7f3d0)](https://www.snapchat.com/add/xt.shivanshu)
+[![Email](https://img.shields.io/badge/Email-202d27?style=for-the-badge&logo=gmail&logoColor=a7f3d0)](mailto:itsupport.shiv@gmail.com)
+[![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-202d27?style=for-the-badge&logo=freecodecamp&logoColor=a7f3d0)](https://www.freecodecamp.org/certification/shivanshu_satyajeet/responsive-web-design)
+[![HackerRank Certificate](https://img.shields.io/badge/HackerRank%20Certificate-202d27?style=for-the-badge&logo=hackerrank&logoColor=a7f3d0)](https://www.hackerrank.com/certificates/588c0e78b0e8)
 
 **Code · Build · Automate · Learn · Repeat.**
 

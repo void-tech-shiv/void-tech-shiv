@@ -13,8 +13,8 @@ if any(w<0 or w>54 or d<0 or d>6 for w,d,_ in days):
     raise ValueError("Unexpected calendar coordinates")
 
 def chart(light):
-    pal = ["#e2e8f0","#c4b5fd","#a78bfa","#7c3aed","#0891b2"] if light else ["#172238","#40316b","#7141bb","#a855f7","#22d3ee"]
-    bg, fg, sub = ("#f8fafc","#172554","#475569") if light else ("#080e1d","#e2e8f0","#91a4c7")
+    pal = ["#e2e9e3","#c2e2cc","#7cc49b","#32916b","#11654e"] if light else ["#1b2721","#244b38","#327957","#45b582","#8ce8be"]
+    bg, fg, sub = ("#f7faf7","#233b31","#526b5f") if light else ("#0d1117","#edf4f0","#a7b9af")
     def points(coords):
         return " ".join(f"{x:.2f},{y:.2f}" for x,y in coords)
     shapes = []
