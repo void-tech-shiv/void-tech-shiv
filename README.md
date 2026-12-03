@@ -40,9 +40,9 @@ Building AI-powered applications, full-stack products, developer tools and autom
 ## 03 / 3D technology modules
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/void-rgb-v4/matrix-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/void-rgb-v4/matrix-light.svg">
-  <img alt="Technology matrix: languages, web, AI, data, DevOps, mobile, design and testing" src="assets/void-rgb-v4/matrix-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/void-rgb-v4/tech-logos-3d-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/void-rgb-v4/tech-logos-3d-light.svg">
+  <img alt="Animated 3D-style Python, JavaScript, TypeScript, Java, React, Node.js, Next.js, FastAPI, PyTorch, OpenCV, PostgreSQL, MongoDB, Docker, C and Git logos" src="assets/void-rgb-v4/tech-logos-3d-dark.svg" width="100%">
 </picture>
 
 <div align="center">
@@ -62,6 +62,8 @@ Building AI-powered applications, full-stack products, developer tools and autom
 | Cloud / DevOps | Vercel, Cloudflare, Docker, GitHub Actions |
 | Mobile | Flutter, React Native, Expo, Android Studio |
 | Design / testing | Figma, Tailwind CSS, Bootstrap, Sass, Framer Motion, Playwright, Vitest, Vite |
+
+<sub>Technology logo artwork: [Simple Icons](https://github.com/simple-icons/simple-icons) and [Devicon](https://github.com/devicons/devicon). Brand marks belong to their respective owners.</sub>
 
 </details>
 
