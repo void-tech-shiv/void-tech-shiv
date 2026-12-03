@@ -45,10 +45,6 @@ Building AI-powered applications, full-stack products, developer tools and autom
   <img alt="Animated 3D-style Python, JavaScript, TypeScript, Java, React, Node.js, Next.js, FastAPI, PyTorch, OpenCV, PostgreSQL, MongoDB, Docker, C and Git logos" src="assets/void-rgb-v4/tech-logos-3d-dark.svg" width="100%">
 </picture>
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=py,java,c,js,ts,react,nextjs,nodejs,fastapi,pytorch,opencv,postgres,mongodb,redis,docker,git,githubactions,cloudflare,vercel,flutter&perline=10" alt="Selected technology icons" width="85%">
-</div>
-
 <details>
 <summary>Explore the wider toolkit</summary>
 
