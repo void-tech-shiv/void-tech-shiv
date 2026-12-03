@@ -13,9 +13,7 @@
 
 **Profile visits**
 
-<sub>Includes 2,000 carried-over visits; counts subsequent counter image requests.</sub>
-
-<img src="https://void-profile-counter.void-tech-shiv.workers.dev/counter.svg" alt="Profile visit counter with imported starting value of 2000" />
+<img src="https://count.getloli.com/@void-tech-shiv?theme=moebooru&amp;padding=7&amp;scale=1&amp;align=top&amp;pixelated=1&amp;darkmode=auto" alt="Profile visit counter" />
 
 </div>
 
