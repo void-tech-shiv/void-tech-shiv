@@ -1,14 +1,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/void-emerald-v3/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/void-emerald-v3/hero-light.svg">
-  <img alt="VOID TECH SHIV — AI, ML, full-stack and cybersecurity student developer" src="assets/void-emerald-v3/hero-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/void-rgb-v4/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/void-rgb-v4/hero-light.svg">
+  <img alt="VOID TECH SHIV — AI, ML, full-stack and cybersecurity student developer" src="assets/void-rgb-v4/hero-dark.svg" width="100%">
 </picture>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-202d27?style=for-the-badge&logo=googlechrome&logoColor=a7f3d0)](https://www.codedev.co.in/) [![Repositories](https://img.shields.io/badge/REPOSITORIES-202d27?style=for-the-badge&logo=github&logoColor=34d399)](https://github.com/void-tech-shiv?tab=repositories) [![LinkedIn](https://img.shields.io/badge/CONNECT-202d27?style=for-the-badge&logo=linkedin&logoColor=a7f3d0)](https://www.linkedin.com/in/shivanshusatyajeet/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-161b22?style=for-the-badge&logo=googlechrome&logoColor=ff537b)](https://www.codedev.co.in/) [![Repositories](https://img.shields.io/badge/REPOSITORIES-161b22?style=for-the-badge&logo=github&logoColor=ff9e45)](https://github.com/void-tech-shiv?tab=repositories) [![LinkedIn](https://img.shields.io/badge/CONNECT-161b22?style=for-the-badge&logo=linkedin&logoColor=f8d24e)](https://www.linkedin.com/in/shivanshusatyajeet/)
 
-[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fvoid-tech-shiv&query=%24.public_repos&label=public%20repos&color=25835f&style=flat-square)](https://github.com/void-tech-shiv?tab=repositories) [![GitHub stars](https://img.shields.io/github/stars/void-tech-shiv?style=flat-square&label=stars&color=147d72)](https://github.com/void-tech-shiv?tab=repositories) [![Followers](https://img.shields.io/github/followers/void-tech-shiv?style=flat-square&color=25835f)](https://github.com/void-tech-shiv?tab=followers)
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fvoid-tech-shiv&query=%24.public_repos&label=public%20repos&color=8957e5&style=flat-square)](https://github.com/void-tech-shiv?tab=repositories) [![GitHub stars](https://img.shields.io/github/stars/void-tech-shiv?style=flat-square&label=stars&color=d29922)](https://github.com/void-tech-shiv?tab=repositories) [![Followers](https://img.shields.io/github/followers/void-tech-shiv?style=flat-square&color=8957e5)](https://github.com/void-tech-shiv?tab=followers)
 
 </div>
 
@@ -32,25 +32,25 @@ Building AI-powered applications, full-stack products, developer tools and autom
 ## 02 / Neural core · AI Command Center
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/void-emerald-v3/core-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/void-emerald-v3/core-light.svg">
-  <img alt="AI command center: generative AI, vision, full-stack, local AI, security, cloud and automation" src="assets/void-emerald-v3/core-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/void-rgb-v4/core-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/void-rgb-v4/core-light.svg">
+  <img alt="AI command center: generative AI, vision, full-stack, local AI, security, cloud and automation" src="assets/void-rgb-v4/core-dark.svg" width="100%">
 </picture>
 
 ## 03 / 3D technology modules
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/void-emerald-v3/matrix-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/void-emerald-v3/matrix-light.svg">
-  <img alt="Technology matrix: languages, web, AI, data, DevOps, mobile, design and testing" src="assets/void-emerald-v3/matrix-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/void-rgb-v4/matrix-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/void-rgb-v4/matrix-light.svg">
+  <img alt="Technology matrix: languages, web, AI, data, DevOps, mobile, design and testing" src="assets/void-rgb-v4/matrix-dark.svg" width="100%">
 </picture>
-
-<details>
-<summary>Explore the wider toolkit and original technology logos</summary>
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=py,java,c,js,ts,react,nextjs,nodejs,fastapi,pytorch,opencv,postgres,mongodb,redis,docker,git,githubactions,cloudflare,vercel,flutter&perline=10" alt="Selected technology icons" width="85%">
 </div>
+
+<details>
+<summary>Explore the wider toolkit</summary>
 
 | Area | Tools and concepts |
 |---|---|
@@ -71,7 +71,7 @@ Building AI-powered applications, full-stack products, developer tools and autom
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/void-tech-shiv/AI-SOC"><img src="assets/void-emerald-v3/project-1.svg" width="100%" alt="AI-SOC — project illustration"></a>
+<a href="https://github.com/void-tech-shiv/AI-SOC"><img src="assets/void-rgb-v4/project-1.svg" width="100%" alt="AI-SOC — project illustration"></a>
 
 ### [AI-SOC](https://github.com/void-tech-shiv/AI-SOC)
 Security operations platform with log ingestion, detections and incident correlation.
@@ -83,7 +83,7 @@ Security operations platform with log ingestion, detections and incident correla
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/void-tech-shiv/AI-Based-Fake-Identity-Document-Screening-System-SIH26188"><img src="assets/void-emerald-v3/project-2.svg" width="100%" alt="DocVerify AI — project illustration"></a>
+<a href="https://github.com/void-tech-shiv/AI-Based-Fake-Identity-Document-Screening-System-SIH26188"><img src="assets/void-rgb-v4/project-2.svg" width="100%" alt="DocVerify AI — project illustration"></a>
 
 ### [DocVerify AI](https://github.com/void-tech-shiv/AI-Based-Fake-Identity-Document-Screening-System-SIH26188)
 Identity document screening with OCR, validation and risk assessment.
@@ -97,7 +97,7 @@ Identity document screening with OCR, validation and risk assessment.
 <tr>
 <td valign="top">
 
-<a href="https://github.com/void-tech-shiv/Passcheck"><img src="assets/void-emerald-v3/project-3.svg" width="100%" alt="PassCheck — project illustration"></a>
+<a href="https://github.com/void-tech-shiv/Passcheck"><img src="assets/void-rgb-v4/project-3.svg" width="100%" alt="PassCheck — project illustration"></a>
 
 ### [PassCheck](https://github.com/void-tech-shiv/Passcheck)
 Privacy-focused password strength and breach exposure analysis.
@@ -109,7 +109,7 @@ Privacy-focused password strength and breach exposure analysis.
 </td>
 <td valign="top">
 
-<a href="https://github.com/void-tech-shiv/VisionPort1111"><img src="assets/void-emerald-v3/project-4.svg" width="100%" alt="VisionPort — project illustration"></a>
+<a href="https://github.com/void-tech-shiv/VisionPort1111"><img src="assets/void-rgb-v4/project-4.svg" width="100%" alt="VisionPort — project illustration"></a>
 
 ### [VisionPort](https://github.com/void-tech-shiv/VisionPort1111)
 Traffic object detection using YOLOv8n and a FastAPI gateway.
@@ -123,7 +123,7 @@ Traffic object detection using YOLOv8n and a FastAPI gateway.
 <tr>
 <td valign="top">
 
-<a href="https://github.com/void-tech-shiv/Voidtechsolution"><img src="assets/void-emerald-v3/project-5.svg" width="100%" alt="VoidTech Solution — project illustration"></a>
+<a href="https://github.com/void-tech-shiv/Voidtechsolution"><img src="assets/void-rgb-v4/project-5.svg" width="100%" alt="VoidTech Solution — project illustration"></a>
 
 ### [VoidTech Solution](https://github.com/void-tech-shiv/Voidtechsolution)
 Full-stack software agency platform.
@@ -135,7 +135,7 @@ Full-stack software agency platform.
 </td>
 <td valign="top">
 
-<a href="https://github.com/void-tech-shiv/kluchat"><img src="assets/void-emerald-v3/project-6.svg" width="100%" alt="KLU Chat — project illustration"></a>
+<a href="https://github.com/void-tech-shiv/kluchat"><img src="assets/void-rgb-v4/project-6.svg" width="100%" alt="KLU Chat — project illustration"></a>
 
 ### [KLU Chat](https://github.com/void-tech-shiv/kluchat)
 Real-time network-based chat with temporary message storage.
@@ -157,8 +157,8 @@ Real-time network-based chat with temporary message storage.
 ## 05 / GitHub telemetry
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/telemetry-emerald-v3-light.svg">
-  <img src="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/telemetry-emerald-v3-dark.svg" width="100%" alt="Daily GitHub public repository metrics and contribution calendar activity">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/telemetry-rgb-v4-light.svg">
+  <img src="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/telemetry-rgb-v4-dark.svg" width="100%" alt="Daily GitHub public repository metrics and contribution calendar activity">
 </picture>
 
 <sub>Daily snapshot from GitHub public repository data and the generated contribution calendar. Repository-language counts use each repository's primary language; active days are not total commits.</sub>
@@ -194,9 +194,9 @@ Real-time network-based chat with temporary message storage.
 ## 06 / Contribution city
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/contribution-city-emerald-v3-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/contribution-city-emerald-v3-light.svg">
-  <img alt="Isometric 3D GitHub contribution intensity chart" src="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/contribution-city-emerald-v3-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/contribution-city-rgb-v4-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/contribution-city-rgb-v4-light.svg">
+  <img alt="Isometric 3D GitHub contribution intensity chart" src="https://raw.githubusercontent.com/void-tech-shiv/void-tech-shiv/output/contribution-city-rgb-v4-dark.svg" width="100%">
 </picture>
 
 ## 07 / Pac-Man contribution animation
@@ -224,15 +224,15 @@ Real-time network-based chat with temporary message storage.
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-202d27?style=for-the-badge&logo=linkedin&logoColor=a7f3d0)](https://www.linkedin.com/in/shivanshusatyajeet/)
-[![GitHub](https://img.shields.io/badge/GitHub-202d27?style=for-the-badge&logo=github&logoColor=a7f3d0)](https://github.com/void-tech-shiv)
-[![Portfolio](https://img.shields.io/badge/Portfolio-202d27?style=for-the-badge&logo=googlechrome&logoColor=a7f3d0)](https://www.codedev.co.in/)
-[![X](https://img.shields.io/badge/X-202d27?style=for-the-badge&logo=x&logoColor=a7f3d0)](https://x.com/xt_shivanshu)
-[![Telegram](https://img.shields.io/badge/Telegram-202d27?style=for-the-badge&logo=telegram&logoColor=a7f3d0)](https://t.me/xtshivanshu)
-[![Snapchat](https://img.shields.io/badge/Snapchat-202d27?style=for-the-badge&logo=snapchat&logoColor=a7f3d0)](https://www.snapchat.com/add/xt.shivanshu)
-[![Email](https://img.shields.io/badge/Email-202d27?style=for-the-badge&logo=gmail&logoColor=a7f3d0)](mailto:itsupport.shiv@gmail.com)
-[![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-202d27?style=for-the-badge&logo=freecodecamp&logoColor=a7f3d0)](https://www.freecodecamp.org/certification/shivanshu_satyajeet/responsive-web-design)
-[![HackerRank Certificate](https://img.shields.io/badge/HackerRank%20Certificate-202d27?style=for-the-badge&logo=hackerrank&logoColor=a7f3d0)](https://www.hackerrank.com/certificates/588c0e78b0e8)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=42e59b)](https://www.linkedin.com/in/shivanshusatyajeet/)
+[![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=37d9f5)](https://github.com/void-tech-shiv)
+[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=googlechrome&logoColor=628bff)](https://www.codedev.co.in/)
+[![X](https://img.shields.io/badge/X-161b22?style=for-the-badge&logo=x&logoColor=bc7aff)](https://x.com/xt_shivanshu)
+[![Telegram](https://img.shields.io/badge/Telegram-161b22?style=for-the-badge&logo=telegram&logoColor=ff537b)](https://t.me/xtshivanshu)
+[![Snapchat](https://img.shields.io/badge/Snapchat-161b22?style=for-the-badge&logo=snapchat&logoColor=ff9e45)](https://www.snapchat.com/add/xt.shivanshu)
+[![Email](https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=f8d24e)](mailto:itsupport.shiv@gmail.com)
+[![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-161b22?style=for-the-badge&logo=freecodecamp&logoColor=42e59b)](https://www.freecodecamp.org/certification/shivanshu_satyajeet/responsive-web-design)
+[![HackerRank Certificate](https://img.shields.io/badge/HackerRank%20Certificate-161b22?style=for-the-badge&logo=hackerrank&logoColor=37d9f5)](https://www.hackerrank.com/certificates/588c0e78b0e8)
 
 **Code · Build · Automate · Learn · Repeat.**
 

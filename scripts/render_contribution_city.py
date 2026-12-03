@@ -13,7 +13,7 @@ if any(w<0 or w>54 or d<0 or d>6 for w,d,_ in days):
     raise ValueError("Unexpected calendar coordinates")
 
 def chart(light):
-    pal = ["#e2e9e3","#c2e2cc","#7cc49b","#32916b","#11654e"] if light else ["#1b2721","#244b38","#327957","#45b582","#8ce8be"]
+    pal = ["#e2e8f0","#b3d6ff","#8d70d6","#e38232","#c83c70"] if light else ["#21262d","#397bd7","#9868ed","#ff9b50","#ff6b9f"]
     bg, fg, sub = ("#f7faf7","#233b31","#526b5f") if light else ("#0d1117","#edf4f0","#a7b9af")
     def points(coords):
         return " ".join(f"{x:.2f},{y:.2f}" for x,y in coords)
@@ -26,11 +26,11 @@ def chart(light):
                  [(x,y-h),(x+5,y-h-6),(x+17,y-h-3),(x+12,y-h+3)]]
         shapes.append(f'<g fill="{pal[l]}" stroke="{bg}" stroke-width=".5">'+"".join(f'<polygon opacity="{opacity}" points="{points(face)}"/>' for face,opacity in zip(faces,[.64,.8,1]))+"</g>")
     legend = "".join(f'<rect x="{395+i*16}" y="182" width="12" height="12" rx="2" fill="{color}"/>' for i,color in enumerate(pal))
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 208" role="img" aria-label="3D contribution intensity chart"><rect width="900" height="208" rx="16" fill="{bg}"/><rect x="1" y="1" width="898" height="206" rx="15" fill="none" stroke="{pal[3]}"/><g font-family="system-ui,sans-serif"><text x="24" y="29" fill="{fg}" font-size="19" font-weight="700">CONTRIBUTION CITY / 3D</text><text x="24" y="48" fill="{sub}" font-size="11">GitHub contribution intensity · same data as the generated snake calendar</text>{"".join(shapes)}<text x="24" y="191" fill="{sub}" font-size="11">Older</text><text x="830" y="191" fill="{sub}" font-size="11">Recent</text>{legend}</g></svg>'
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 208" role="img" aria-label="3D contribution intensity chart"><rect width="900" height="208" rx="16" fill="{bg}"/><rect x="1" y="1" width="898" height="206" rx="15" fill="none" stroke="{pal[2]}"/><g font-family="system-ui,sans-serif"><text x="24" y="29" fill="{fg}" font-size="19" font-weight="700">CONTRIBUTION CITY / 3D</text><text x="24" y="48" fill="{sub}" font-size="11">GitHub contribution intensity · same data as the generated snake calendar</text>{"".join(shapes)}<text x="24" y="191" fill="{sub}" font-size="11">Older</text><text x="830" y="191" fill="{sub}" font-size="11">Recent</text>{legend}</g></svg>'
 
 for mode in ("dark","light"):
     svg = chart(mode=="light")
     ET.fromstring(svg)
     Path(f"dist/contribution-city-{mode}.svg").write_text(svg,encoding="utf-8")
-    Path(f"dist/contribution-city-emerald-v3-{mode}.svg").write_text(svg,encoding="utf-8")
+    Path(f"dist/contribution-city-rgb-v4-{mode}.svg").write_text(svg,encoding="utf-8")
 print(f"Generated two 3D charts from {len(days)} calendar cells.")
