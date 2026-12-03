@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/command-center/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/command-center/hero-light.svg">
-  <img alt="VOID TECH SHIV — AI, ML, full-stack and cybersecurity student developer" src="assets/command-center/hero-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/void-dimension/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/void-dimension/hero-light.svg">
+  <img alt="VOID TECH SHIV — AI, ML, full-stack and cybersecurity student developer" src="assets/void-dimension/hero-dark.svg" width="100%">
 </picture>
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-141b35?style=for-the-badge&logo=googlechrome&logoColor=36e2f5)](https://www.codedev.co.in/) [![Repositories](https://img.shields.io/badge/REPOSITORIES-141b35?style=for-the-badge&logo=github&logoColor=a879ff)](https://github.com/void-tech-shiv?tab=repositories) [![LinkedIn](https://img.shields.io/badge/CONNECT-141b35?style=for-the-badge&logo=linkedin&logoColor=36e2f5)](https://www.linkedin.com/in/shivanshusatyajeet/)
@@ -29,20 +29,20 @@ Building AI-powered applications, full-stack products, developer tools and autom
 </tr>
 </table>
 
-## 02 / AI Command Center
+## 02 / Neural core · AI Command Center
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/command-center/neural-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/command-center/neural-light.svg">
-  <img alt="AI command center: generative AI, vision, full-stack, local AI, security, cloud and automation" src="assets/command-center/neural-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/void-dimension/core-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/void-dimension/core-light.svg">
+  <img alt="AI command center: generative AI, vision, full-stack, local AI, security, cloud and automation" src="assets/void-dimension/core-dark.svg" width="100%">
 </picture>
 
-## 03 / Technology matrix
+## 03 / 3D technology modules
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/command-center/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/command-center/stack-light.svg">
-  <img alt="Technology matrix: languages, web, AI, data, DevOps, mobile, design and testing" src="assets/command-center/stack-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/void-dimension/matrix-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/void-dimension/matrix-light.svg">
+  <img alt="Technology matrix: languages, web, AI, data, DevOps, mobile, design and testing" src="assets/void-dimension/matrix-dark.svg" width="100%">
 </picture>
 
 <div align="center">
@@ -65,11 +65,13 @@ Building AI-powered applications, full-stack products, developer tools and autom
 
 </details>
 
-## 04 / Featured projects
+## 04 / Project universe
 
 <table>
 <tr>
 <td width="50%" valign="top">
+
+<a href="https://github.com/void-tech-shiv/AI-SOC"><img src="assets/void-dimension/project-1.svg" width="100%" alt="AI-SOC — project illustration"></a>
 
 ### [AI-SOC](https://github.com/void-tech-shiv/AI-SOC)
 Security operations platform with log ingestion, detections and incident correlation.
@@ -80,6 +82,8 @@ Security operations platform with log ingestion, detections and incident correla
 
 </td>
 <td width="50%" valign="top">
+
+<a href="https://github.com/void-tech-shiv/AI-Based-Fake-Identity-Document-Screening-System-SIH26188"><img src="assets/void-dimension/project-2.svg" width="100%" alt="DocVerify AI — project illustration"></a>
 
 ### [DocVerify AI](https://github.com/void-tech-shiv/AI-Based-Fake-Identity-Document-Screening-System-SIH26188)
 Identity document screening with OCR, validation and risk assessment.
@@ -93,6 +97,8 @@ Identity document screening with OCR, validation and risk assessment.
 <tr>
 <td valign="top">
 
+<a href="https://github.com/void-tech-shiv/Passcheck"><img src="assets/void-dimension/project-3.svg" width="100%" alt="PassCheck — project illustration"></a>
+
 ### [PassCheck](https://github.com/void-tech-shiv/Passcheck)
 Privacy-focused password strength and breach exposure analysis.
 
@@ -102,6 +108,8 @@ Privacy-focused password strength and breach exposure analysis.
 
 </td>
 <td valign="top">
+
+<a href="https://github.com/void-tech-shiv/VisionPort1111"><img src="assets/void-dimension/project-4.svg" width="100%" alt="VisionPort — project illustration"></a>
 
 ### [VisionPort](https://github.com/void-tech-shiv/VisionPort1111)
 Traffic object detection using YOLOv8n and a FastAPI gateway.
@@ -115,6 +123,8 @@ Traffic object detection using YOLOv8n and a FastAPI gateway.
 <tr>
 <td valign="top">
 
+<a href="https://github.com/void-tech-shiv/Voidtechsolution"><img src="assets/void-dimension/project-5.svg" width="100%" alt="VoidTech Solution — project illustration"></a>
+
 ### [VoidTech Solution](https://github.com/void-tech-shiv/Voidtechsolution)
 Full-stack software agency platform.
 
@@ -124,6 +134,8 @@ Full-stack software agency platform.
 
 </td>
 <td valign="top">
+
+<a href="https://github.com/void-tech-shiv/kluchat"><img src="assets/void-dimension/project-6.svg" width="100%" alt="KLU Chat — project illustration"></a>
 
 ### [KLU Chat](https://github.com/void-tech-shiv/kluchat)
 Real-time network-based chat with temporary message storage.
