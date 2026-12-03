@@ -10,6 +10,11 @@
 
 [![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fvoid-tech-shiv&query=%24.public_repos&label=public%20repos&color=8957e5&style=flat-square)](https://github.com/void-tech-shiv?tab=repositories) [![GitHub stars](https://img.shields.io/github/stars/void-tech-shiv?style=flat-square&label=stars&color=d29922)](https://github.com/void-tech-shiv?tab=repositories) [![Followers](https://img.shields.io/github/followers/void-tech-shiv?style=flat-square&color=8957e5)](https://github.com/void-tech-shiv?tab=followers)
 
+
+**Profile visits**
+
+<img src="https://count.getloli.com/@void-tech-shiv?theme=moebooru&amp;padding=7&amp;scale=1&amp;align=top&amp;pixelated=1&amp;darkmode=auto" alt="Profile visit counter" />
+
 </div>
 
 
